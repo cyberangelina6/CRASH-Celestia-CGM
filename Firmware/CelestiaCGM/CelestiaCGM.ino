@@ -1,6 +1,7 @@
 /*
   CYBER Celestia CGM - main program
   Board: Arduino Nano ESP32 (Tools > Board > Arduino ESP32 Boards > Arduino Nano ESP32)
+  IMPORTANT: Tools > Pin Numbering > "By GPIO number (legacy)", or the LEDs stay dark.
   Libraries: "LSM6" by Pololu, and "Adafruit NeoPixel" by Adafruit
             (Sketch > Include Library > Manage Libraries)
 
